@@ -1,6 +1,6 @@
 {
-  "startedAt": "2026-12-03T20:15:35.847Z",
-  "finishedAt": "2026-12-03T20:17:49.425Z",
+  "startedAt": "2026-12-03T22:56:36.704Z",
+  "finishedAt": "2026-12-03T22:58:10.611Z",
   "ok": true,
   "error": null,
   "account": {
@@ -19,7 +19,7 @@
     "downloaded": 0,
     "reused": 12831,
     "failed": 0,
-    "removedDirs": 5,
+    "removedDirs": 0,
     "totalMB": 668
   },
   "issues": {
