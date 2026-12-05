@@ -1,6 +1,6 @@
 {
-  "startedAt": "2026-12-05T13:25:56.229Z",
-  "finishedAt": "2026-12-05T13:28:23.246Z",
+  "startedAt": "2026-12-05T16:00:44.034Z",
+  "finishedAt": "2026-12-05T16:02:59.596Z",
   "ok": true,
   "error": null,
   "account": {
@@ -10,14 +10,14 @@
   "totals": {
     "posts": 1420,
     "products": 1390,
-    "available": 1262,
-    "reserved": 8,
-    "sold": 120,
+    "available": 1260,
+    "reserved": 9,
+    "sold": 121,
     "skippedNoPrice": 30
   },
   "images": {
     "downloaded": 0,
-    "reused": 12851,
+    "reused": 12842,
     "failed": 0,
     "removedDirs": 0,
     "totalMB": 669
