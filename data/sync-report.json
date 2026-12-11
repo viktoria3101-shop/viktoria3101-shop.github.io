@@ -1,26 +1,26 @@
 {
-  "startedAt": "2026-12-11T13:58:54.714Z",
-  "finishedAt": "2026-12-11T14:01:50.576Z",
+  "startedAt": "2026-12-11T16:49:39.765Z",
+  "finishedAt": "2026-12-11T16:52:07.136Z",
   "ok": true,
   "error": null,
   "account": {
     "username": "viktoria3101_shop",
-    "mediaCount": 1424
+    "mediaCount": 1428
   },
   "totals": {
-    "posts": 1429,
-    "products": 1397,
-    "available": 1260,
+    "posts": 1433,
+    "products": 1401,
+    "available": 1263,
     "reserved": 8,
-    "sold": 129,
+    "sold": 130,
     "skippedNoPrice": 32
   },
   "images": {
-    "downloaded": 0,
-    "reused": 12849,
+    "downloaded": 64,
+    "reused": 12818,
     "failed": 0,
-    "removedDirs": 0,
-    "totalMB": 668
+    "removedDirs": 2,
+    "totalMB": 671
   },
   "issues": {
     "noPrice": [
@@ -95,6 +95,9 @@
       "https://www.instagram.com/p/C1-H6HIoKUN/"
     ],
     "noBrand": [
+      "https://www.instagram.com/p/Dg0KougERGF/",
+      "https://www.instagram.com/p/Dg0Ho8nkeML/",
+      "https://www.instagram.com/p/Dg0GEt9EXkT/",
       "https://www.instagram.com/p/DgxpG8GkWrU/",
       "https://www.instagram.com/p/DgvIixYkU_j/",
       "https://www.instagram.com/p/Dgp2kCzDRA5/",
@@ -129,7 +132,6 @@
       "https://www.instagram.com/p/Dfh08PRCkNr/",
       "https://www.instagram.com/p/DffMFhojLy8/",
       "https://www.instagram.com/p/DfclIi-kfSW/",
-      "https://www.instagram.com/p/DfZdK7kkRGR/",
       "https://www.instagram.com/p/DfU8GSGkSjL/",
       "https://www.instagram.com/p/DfPMoRkERsX/",
       "https://www.instagram.com/p/DfPL-QOETsP/",
@@ -167,7 +169,6 @@
       "https://www.instagram.com/p/DeZpMi7jN7b/",
       "https://www.instagram.com/p/DeZmZFQjCKK/",
       "https://www.instagram.com/p/DeZjox1DAEK/",
-      "https://www.instagram.com/p/DeZhujhDCKh/",
       "https://www.instagram.com/p/DeW2eFQDNf1/",
       "https://www.instagram.com/p/DeR3OBnDMb8/",
       "https://www.instagram.com/p/DePRHOgjKtH/",
@@ -188,7 +189,6 @@
       "https://www.instagram.com/p/DdwOCarjGJ6/",
       "https://www.instagram.com/p/DdwJjZdjLuH/",
       "https://www.instagram.com/p/Ddt4FFQDMPQ/",
-      "https://www.instagram.com/p/Ddt0NJyDIBL/",
       "https://www.instagram.com/p/Ddtv925DPNj/",
       "https://www.instagram.com/p/DdosnqODCyh/",
       "https://www.instagram.com/p/DdorX5CjPI4/",
