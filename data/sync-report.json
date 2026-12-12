@@ -1,25 +1,25 @@
 {
-  "startedAt": "2026-12-12T16:25:46.868Z",
-  "finishedAt": "2026-12-12T16:27:58.739Z",
+  "startedAt": "2026-12-12T19:32:18.423Z",
+  "finishedAt": "2026-12-12T19:34:30.678Z",
   "ok": true,
   "error": null,
   "account": {
     "username": "viktoria3101_shop",
-    "mediaCount": 1428
+    "mediaCount": 1421
   },
   "totals": {
-    "posts": 1433,
-    "products": 1401,
-    "available": 1263,
+    "posts": 1426,
+    "products": 1394,
+    "available": 1265,
     "reserved": 8,
-    "sold": 130,
+    "sold": 121,
     "skippedNoPrice": 32
   },
   "images": {
-    "downloaded": 0,
-    "reused": 12882,
+    "downloaded": 24,
+    "reused": 12862,
     "failed": 0,
-    "removedDirs": 0,
+    "removedDirs": 10,
     "totalMB": 671
   },
   "issues": {
@@ -1264,12 +1264,6 @@
           "status": "available"
         },
         {
-          "photo": 18,
-          "post": "https://www.instagram.com/p/C4au8tUN105/",
-          "oldPrice": 190,
-          "status": "sold"
-        },
-        {
           "photo": 19,
           "post": "https://www.instagram.com/p/C6TjEA9NHkF/",
           "oldPrice": 200,
@@ -1287,7 +1281,8 @@
         3,
         6,
         11,
-        14
+        14,
+        18
       ]
     },
     {
@@ -1306,12 +1301,6 @@
           "post": "https://www.instagram.com/p/C_lM9UutG1a/",
           "oldPrice": 280,
           "status": "available"
-        },
-        {
-          "photo": 11,
-          "post": "https://www.instagram.com/p/DAgBUqxNu61/",
-          "oldPrice": 300,
-          "status": "sold"
         },
         {
           "photo": 12,
@@ -1370,6 +1359,7 @@
         6,
         7,
         10,
+        11,
         13
       ]
     },
@@ -1379,28 +1369,10 @@
       "photos": 20,
       "matched": [
         {
-          "photo": 2,
-          "post": "https://www.instagram.com/p/C_pVHsaNNnB/",
-          "oldPrice": 250,
-          "status": "sold"
-        },
-        {
           "photo": 3,
           "post": "https://www.instagram.com/p/C9HFpeoNhd-/",
           "oldPrice": 300,
           "status": "available"
-        },
-        {
-          "photo": 4,
-          "post": "https://www.instagram.com/p/DDWdcleNNik/",
-          "oldPrice": 280,
-          "status": "sold"
-        },
-        {
-          "photo": 7,
-          "post": "https://www.instagram.com/p/DAgBUqxNu61/",
-          "oldPrice": 300,
-          "status": "sold"
         },
         {
           "photo": 8,
@@ -1443,22 +1415,20 @@
           "post": "https://www.instagram.com/p/DP4DUO2DB8e/",
           "oldPrice": 250,
           "status": "available"
-        },
-        {
-          "photo": 20,
-          "post": "https://www.instagram.com/p/DQ7MTVFjAuC/",
-          "oldPrice": 350,
-          "status": "sold"
         }
       ],
       "unmatched": [
+        2,
+        4,
         5,
         6,
+        7,
         11,
         12,
         15,
         18,
-        19
+        19,
+        20
       ]
     },
     {
@@ -1527,12 +1497,6 @@
           "status": "sold"
         },
         {
-          "photo": 14,
-          "post": "https://www.instagram.com/p/DEknHPZNeOh/",
-          "oldPrice": 270,
-          "status": "sold"
-        },
-        {
           "photo": 15,
           "post": "https://www.instagram.com/p/DCzFkFzt3VD/",
           "oldPrice": 280,
@@ -1571,7 +1535,8 @@
       ],
       "unmatched": [
         7,
-        11
+        11,
+        14
       ]
     }
   ]
