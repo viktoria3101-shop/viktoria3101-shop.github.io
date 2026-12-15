@@ -1,6 +1,6 @@
 {
-  "startedAt": "2026-12-15T19:45:19.481Z",
-  "finishedAt": "2026-12-15T19:47:56.845Z",
+  "startedAt": "2026-12-15T22:35:38.892Z",
+  "finishedAt": "2026-12-15T22:38:06.365Z",
   "ok": true,
   "error": null,
   "account": {
@@ -16,8 +16,8 @@
     "skippedNoPrice": 32
   },
   "images": {
-    "downloaded": 22,
-    "reused": 12819,
+    "downloaded": 0,
+    "reused": 12841,
     "failed": 0,
     "removedDirs": 0,
     "totalMB": 670
