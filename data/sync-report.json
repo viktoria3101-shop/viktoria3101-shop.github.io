@@ -1,23 +1,23 @@
 {
-  "startedAt": "2026-12-18T13:12:12.670Z",
-  "finishedAt": "2026-12-18T13:14:38.472Z",
+  "startedAt": "2026-12-18T15:52:04.591Z",
+  "finishedAt": "2026-12-18T15:54:32.162Z",
   "ok": true,
   "error": null,
   "account": {
     "username": "viktoria3101_shop",
-    "mediaCount": 1428
+    "mediaCount": 1427
   },
   "totals": {
-    "posts": 1433,
-    "products": 1401,
-    "available": 1259,
+    "posts": 1432,
+    "products": 1400,
+    "available": 1258,
     "reserved": 10,
     "sold": 132,
     "skippedNoPrice": 32
   },
   "images": {
-    "downloaded": 42,
-    "reused": 12825,
+    "downloaded": 0,
+    "reused": 12857,
     "failed": 0,
     "removedDirs": 1,
     "totalMB": 671
