@@ -5,7 +5,7 @@ window.SHOP_DATA = {
   "username": "viktoria3101_shop",
   "city": "Київ"
  },
- "updatedAt": "2026-12-20T01:16:54.057Z",
+ "updatedAt": "2026-12-20T03:58:02.194Z",
  "posts": [
   {
    "id": "18094400855703001",
