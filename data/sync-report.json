@@ -1,26 +1,26 @@
 {
-  "startedAt": "2026-12-22T13:18:24.987Z",
-  "finishedAt": "2026-12-22T13:21:13.912Z",
+  "startedAt": "2026-12-22T16:00:40.984Z",
+  "finishedAt": "2026-12-22T16:02:45.425Z",
   "ok": true,
   "error": null,
   "account": {
     "username": "viktoria3101_shop",
-    "mediaCount": 1417
+    "mediaCount": 1422
   },
   "totals": {
-    "posts": 1422,
-    "products": 1390,
-    "available": 1262,
+    "posts": 1427,
+    "products": 1395,
+    "available": 1266,
     "reserved": 7,
-    "sold": 121,
+    "sold": 122,
     "skippedNoPrice": 32
   },
   "images": {
-    "downloaded": 0,
+    "downloaded": 45,
     "reused": 12854,
     "failed": 0,
     "removedDirs": 0,
-    "totalMB": 671
+    "totalMB": 675
   },
   "issues": {
     "noPrice": [
@@ -95,6 +95,8 @@
       "https://www.instagram.com/p/C1-H6HIoKUN/"
     ],
     "noBrand": [
+      "https://www.instagram.com/p/DhQQPvPkamU/",
+      "https://www.instagram.com/p/DhQPUFaEV0P/",
       "https://www.instagram.com/p/DhN7n7wJeLV/",
       "https://www.instagram.com/p/DhLAjmiEaMf/",
       "https://www.instagram.com/p/DhK-LSNkVNS/",
