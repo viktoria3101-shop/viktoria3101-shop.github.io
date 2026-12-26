@@ -1,26 +1,26 @@
 {
-  "startedAt": "2026-12-26T10:09:34.814Z",
-  "finishedAt": "2026-12-26T10:12:01.263Z",
+  "startedAt": "2026-12-26T17:42:45.013Z",
+  "finishedAt": "2026-12-26T17:44:54.039Z",
   "ok": true,
   "error": null,
   "account": {
     "username": "viktoria3101_shop",
-    "mediaCount": 1417
+    "mediaCount": 1414
   },
   "totals": {
-    "posts": 1422,
-    "products": 1390,
-    "available": 1268,
+    "posts": 1419,
+    "products": 1387,
+    "available": 1266,
     "reserved": 7,
-    "sold": 115,
+    "sold": 114,
     "skippedNoPrice": 32
   },
   "images": {
-    "downloaded": 0,
-    "reused": 12895,
+    "downloaded": 22,
+    "reused": 12838,
     "failed": 0,
-    "removedDirs": 0,
-    "totalMB": 675
+    "removedDirs": 6,
+    "totalMB": 673
   },
   "issues": {
     "noPrice": [
@@ -94,8 +94,9 @@
       "https://www.instagram.com/p/C1-H6HIoKUN/"
     ],
     "noBrand": [
-      "https://www.instagram.com/p/DhYWiWsEQmw/",
-      "https://www.instagram.com/p/DhYVRy5EehI/",
+      "https://www.instagram.com/p/Dha4xO5kW83/",
+      "https://www.instagram.com/p/Dha3HS6ETUN/",
+      "https://www.instagram.com/p/Dha003vEdqk/",
       "https://www.instagram.com/p/DhYTnG9Ebti/",
       "https://www.instagram.com/p/DhYS7TeEbAQ/",
       "https://www.instagram.com/p/DhYRghuESat/",
@@ -189,7 +190,6 @@
       "https://www.instagram.com/p/DeMr8i4DDzm/",
       "https://www.instagram.com/p/DeKIFtnjGC-/",
       "https://www.instagram.com/p/DeKHS0gjOs4/",
-      "https://www.instagram.com/p/DeE0X7NDDZ4/",
       "https://www.instagram.com/p/DeCdcoMDJIM/",
       "https://www.instagram.com/p/Dd9RzkcDF8-/",
       "https://www.instagram.com/p/Dd9N1LhDDtq/",
@@ -238,7 +238,6 @@
       "https://www.instagram.com/p/DdCFJTrjEF0/",
       "https://www.instagram.com/p/DdB_Yj3DMdB/",
       "https://www.instagram.com/p/Dc_nWs9jIha/",
-      "https://www.instagram.com/p/Dc_lcRVjLkG/",
       "https://www.instagram.com/p/Dc_hv7yDBEg/",
       "https://www.instagram.com/p/Dc8rOT6DAYW/",
       "https://www.instagram.com/p/Dc33DZOjFrp/",
