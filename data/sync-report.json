@@ -1,6 +1,6 @@
 {
-  "startedAt": "2026-12-30T06:39:26.189Z",
-  "finishedAt": "2026-12-30T06:41:19.187Z",
+  "startedAt": "2026-12-30T19:27:07.235Z",
+  "finishedAt": "2026-12-30T19:29:16.155Z",
   "ok": true,
   "error": null,
   "account": {
@@ -10,14 +10,14 @@
   "totals": {
     "posts": 1419,
     "products": 1387,
-    "available": 1263,
+    "available": 1262,
     "reserved": 7,
-    "sold": 117,
+    "sold": 118,
     "skippedNoPrice": 32
   },
   "images": {
     "downloaded": 0,
-    "reused": 12841,
+    "reused": 12834,
     "failed": 0,
     "removedDirs": 0,
     "totalMB": 672
@@ -402,7 +402,6 @@
       "https://www.instagram.com/p/DXHTdurjLxQ/",
       "https://www.instagram.com/p/DXFDwSnjNeE/",
       "https://www.instagram.com/p/DW9Wa9NjB0b/",
-      "https://www.instagram.com/p/DW6xtXeDLiX/",
       "https://www.instagram.com/p/DW1jjp_jNYn/",
       "https://www.instagram.com/p/DW1gnM2DNa9/",
       "https://www.instagram.com/p/DWwdeW-DMGa/",
